@@ -1,0 +1,65 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="maui18lab.MainPage"
+             BackgroundColor="White">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+            <Label
+                TextColor="Black"
+                Text="Бой против монстра"
+                Style="{StaticResource Headline}"
+                SemanticProperties.HeadingLevel="Level1" />
+
+            <Grid Margin="8">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition />
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition />
+                </Grid.ColumnDefinitions>
+                <Grid.RowDefinitions>
+                    <RowDefinition />
+                </Grid.RowDefinitions>
+                <Frame Grid.Column="0" BorderColor="Gray" BackgroundColor="White">
+                    <VerticalStackLayout>
+                        <Label TextColor="Black" FontAttributes="Bold" Text="Игрок" HorizontalOptions="Start"/>
+                        <Label TextColor="Black" Text="HP: 100/100"/>
+                        <ProgressBar Progress="1" ProgressColor="Lime"/>
+                        <Label TextColor="Gray" Text="Сила 6-12"/>
+                    </VerticalStackLayout>
+                </Frame>
+
+                <BoxView  Grid.Column="1" Color="Gray" WidthRequest="2" VerticalOptions="Fill" HorizontalOptions="Center" Margin="10"/>
+
+                <Frame Grid.Column="2" BorderColor="Gray" BackgroundColor="White" VerticalOptions="Center">
+                    <VerticalStackLayout>
+                        <Label TextColor="Black" FontAttributes="Bold" Text="Монстр" HorizontalOptions="Start"/>
+                        <Label TextColor="Black" Text="HP: 80/80"/>
+                        <ProgressBar Progress="1" ProgressColor="Red"/>
+                        <Label TextColor="Gray" Text="Сила 5-10"/>
+                    </VerticalStackLayout>
+                </Frame>
+            </Grid>
+
+            <FlexLayout Wrap="Wrap" JustifyContent="Center">
+                <Button TextColor ="Black"  Text="Атаковать" WidthRequest="120" Margin="3" IsEnabled="False"/>
+                <Button TextColor ="Black"  Text="Вылечиться" WidthRequest="120"  Margin="3" IsEnabled="False"/>
+                <Button TextColor ="Black"  Text="Супер атака" WidthRequest="120" Margin="3" IsEnabled="False"/>
+                <Button TextColor ="Black"  Text="Новая игра" WidthRequest="120" Margin="3" IsEnabled="True"/>
+            </FlexLayout>
+
+
+            <Frame BorderColor="Gray"  BackgroundColor="White" HeightRequest="600">
+                <ScrollView>
+                    <VerticalStackLayout>
+                        <Label TextColor="Black" Text="Бой начат..." VerticalOptions="Start" HorizontalOptions="Start"/>
+                    </VerticalStackLayout>
+                </ScrollView>
+            </Frame>
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
